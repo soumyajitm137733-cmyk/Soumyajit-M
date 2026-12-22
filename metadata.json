@@ -1,0 +1,6 @@
+{
+  "name": "Sai Enterprises",
+  "description": "Residential and commercial plumbing, concealed piping, drainage, and sanitaryware installation services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
